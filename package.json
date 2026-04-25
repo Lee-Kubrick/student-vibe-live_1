@@ -1,0 +1,14 @@
+{
+  "name": "student-vibe-live",
+  "version": "1.0.0",
+  "description": "Live interactive class presentation for up to 50 students using phones",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  }
+}
